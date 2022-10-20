@@ -3,5 +3,5 @@
 ## Subjects:
 
 ### [Pi](https://github.com/mohsenemx/frax/wiki/Pi)
-### * Log Function
-### * Logt Function
+### [Log Function](https://github.com/mohsenemx/frax/wiki/Log()-Function)
+### Logt Function
