@@ -2,6 +2,6 @@
 # Welcome to the FRAX wiki!
 ## Subjects:
 
-### * Pi
+### [Pi](https://github.com/mohsenemx/frax/wiki/Pi)
 ### * Log Function
 ### * Logt Function
