@@ -4,7 +4,7 @@ So, to make it easier to track what's going on, I added a feature known as Logt(
 
 ***
 
-## Syntax:
+## Syntax
 `logt(MyString, MyFileNameString);`
 
 ***
