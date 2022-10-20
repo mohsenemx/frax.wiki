@@ -2,8 +2,9 @@
 So, to make it easier to track what's going on,
 I added a feature known as Log(), what it does is pretty simple!
 It's a function that accepts only 1 parameter.
+> This function uses "iostream" library.
 
-## Syntax:
+## Syntax
 `
 log(MyString);
 `
