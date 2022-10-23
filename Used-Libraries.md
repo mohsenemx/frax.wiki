@@ -15,7 +15,6 @@ Here is a list of used libraries and header files in Frax, so you don't include 
 <time.h>
 
 <stdio.h>
-
 `
 ***
 You won't need to include these, as they're already included in Frax.
