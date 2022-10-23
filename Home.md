@@ -2,6 +2,7 @@
 Welcome to the FRAX wiki!
 
 Useful Links:
+### [Used Libraries](https://github.com/mohsenemx/frax/wiki/Used-Libraries)
 
 ### [Pi](https://github.com/mohsenemx/frax/wiki/Pi)
 ### [Phi](https://github.com/mohsenemx/frax/wiki/Phi)
